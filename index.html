@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="meta-title">7 Star Interior | Patna | Interior Design Studio</title>
+    <meta name="description" id="meta-description" content="7 Star Interior - A Patna-based interior design studio specializing in residential, kitchen, office interiors and turnkey projects.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text" id="nav-logo-text">7<span class="logo-star">★</span>Star</span>
+                <span class="logo-subtitle" id="nav-logo-subtitle">INTERIOR · PATNA</span>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#packages" class="nav-link">Packages</a>
+                <a href="#journal" class="nav-link">Journal</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <button class="nav-cta">Book Free Consultation</button>
+            
+            <div class="nav-hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section — Cinematic Slider -->
+    <section class="hero" id="home">
+
+        <!-- Slider track: slides injected by script.js from config.js -->
+        <div class="hero-slider" id="hero-slider">
+            <!-- slides populated dynamically -->
+        </div>
+
+        <!-- Cinematic dark gradient overlay -->
+        <div class="hero-overlay"></div>
+
+        <!-- Slide progress bar -->
+        <div class="hero-progress-bar" id="hero-progress-bar"></div>
+
+        <!-- Centered typography -->
+        <div class="hero-content">
+            <div class="eyebrow" id="hero-eyebrow">INTERIOR DESIGN STUDIO · PATNA</div>
+            <h1 id="hero-heading">Interiors composed with the <em>quiet confidence</em> of a well-made home.</h1>
+            <p class="hero-subtext" id="hero-subtext">7 Star Interior is a Patna-based studio designing residences, kitchens and workplaces with considered materials, precise craft and end-to-end turnkey delivery.</p>
+
+            <div class="hero-ctas">
+                <button class="cta-primary">Book Free Consultation →</button>
+                <button class="cta-secondary">View Portfolio</button>
+            </div>
+        </div>
+
+        <!-- Slide counter dots — injected by script.js -->
+        <div class="hero-dots" id="hero-dots"></div>
+
+        <!-- Slide number indicator (current / total) -->
+        <div class="hero-slide-counter">
+            <span id="hero-slide-current">01</span>
+            <span class="hero-slide-sep"></span>
+            <span id="hero-slide-total">05</span>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>SCROLL TO EXPLORE</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-left">
+                <div class="eyebrow-with-line">ABOUT THE STUDIO</div>
+                <h2 id="about-heading">A Patna studio that treats every home like a quiet work of architecture.</h2>
+            </div>
+            
+            <div class="about-right">
+                <p id="about-para1">For over a decade, 7 Star Interior has been designing interiors across Bihar — from intimate apartments and family homes to modular kitchens and executive workspaces. Our approach is quiet and considered: we start with how you live, and let the materials, light and proportion follow.</p>
+                
+                <p id="about-para2">Every project is led by a single designer and delivered by our in-house craft and execution team — so what you see in the 3D render is what you walk into on handover day.</p>
+                
+                <div class="about-stats" id="about-stats">
+                    <div class="stat">
+                        <div class="stat-number" id="stat-0">12+</div>
+                        <div class="stat-label" id="stat-label-0">Years of practice</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <div class="stat-number" id="stat-1">250+</div>
+                        <div class="stat-label" id="stat-label-1">Projects across Bihar</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="services-container">
+            <div class="services-header">
+                <div class="eyebrow">WHAT WE DO</div>
+                <div class="services-title-row">
+                    <h2>Five disciplines, one considered studio.</h2>
+                    <p class="services-intro">From a single room to a full turnkey project, we bring the same rigour, craft and restraint to every brief.</p>
+                </div>
+            </div>
+            
+            <!-- Services cards are injected here by script.js -->
+            <div class="services-grid" id="services-grid"></div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="portfolio-container">
+            <div class="portfolio-header">
+                <div class="eyebrow">SELECTED WORK</div>
+                <h2>Spaces We've Transformed</h2>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item portfolio-item-large">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1000&q=90&fit=crop" alt="The Patel Residence">
+                    <div class="portfolio-overlay">
+                        <h3>The Patel Residence</h3>
+                        <p>Residential</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=90&fit=crop" alt="Modern Kitchen">
+                    <div class="portfolio-overlay">
+                        <h3>Modern Kitchen</h3>
+                        <p>Modular Kitchen</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=90&fit=crop" alt="Tech Startup Office">
+                    <div class="portfolio-overlay">
+                        <h3>Tech Startup Office</h3>
+                        <p>Office Interior</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=90&fit=crop" alt="Complete Renovation">
+                    <div class="portfolio-overlay">
+                        <h3>Complete Renovation</h3>
+                        <p>Home Renovation</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item portfolio-item-large">
+                    <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=1000&q=90&fit=crop" alt="Luxury Penthouse">
+                    <div class="portfolio-overlay">
+                        <h3>Luxury Penthouse</h3>
+                        <p>Turnkey Project</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=90&fit=crop" alt="Family Home">
+                    <div class="portfolio-overlay">
+                        <h3>Family Home</h3>
+                        <p>Residential</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="process-container">
+            <div class="process-header">
+                <div class="eyebrow">HOW WE WORK</div>
+                <h2>Our 4-Step Process</h2>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <h3>Consultation</h3>
+                    <p>We listen to your vision, understand your needs, and explore possibilities together. This is where every great project begins.</p>
+                </div>
+                
+                <div class="process-arrow">→</div>
+                
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <h3>Design</h3>
+                    <p>Our designers create mood boards, 3D renders, and detailed plans tailored to your space and lifestyle.</p>
+                </div>
+                
+                <div class="process-arrow">→</div>
+                
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <h3>Execution</h3>
+                    <p>We handle procurement, construction, and installation with precision, craft, and attention to every detail.</p>
+                </div>
+                
+                <div class="process-arrow">→</div>
+                
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <h3>Handover</h3>
+                    <p>Final touches, walkthrough, and ongoing support — your space is ready to live in and love.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages" id="packages">
+        <div class="packages-container">
+            <div class="packages-header">
+                <div class="eyebrow">INVESTMENT</div>
+                <h2>Transparent Pricing</h2>
+                <p>Choose the package that fits your project scope and budget.</p>
+            </div>
+            
+            <div class="packages-grid">
+                <div class="package-card">
+                    <h3>Single Room</h3>
+                    <div class="package-price">₹2L - 5L</div>
+                    <p class="package-desc">Perfect for bedroom, living room, or kitchen refresh.</p>
+                    <ul class="package-features">
+                        <li>Design consultation</li>
+                        <li>3D renders</li>
+                        <li>Material selection</li>
+                        <li>Execution &amp; installation</li>
+                    </ul>
+                    <button class="package-cta">Get Quote</button>
+                </div>
+                
+                <div class="package-card featured">
+                    <div class="package-badge">Popular</div>
+                    <h3>Full Home</h3>
+                    <div class="package-price">₹5L - 15L</div>
+                    <p class="package-desc">Complete home interior design with all rooms.</p>
+                    <ul class="package-features">
+                        <li>Full home design</li>
+                        <li>3D renders for all rooms</li>
+                        <li>Premium materials</li>
+                        <li>Project management</li>
+                        <li>Warranty &amp; support</li>
+                    </ul>
+                    <button class="package-cta">Get Quote</button>
+                </div>
+                
+                <div class="package-card">
+                    <h3>Turnkey Project</h3>
+                    <div class="package-price">₹15L+</div>
+                    <p class="package-desc">End-to-end project from concept to completion.</p>
+                    <ul class="package-features">
+                        <li>Complete design</li>
+                        <li>Procurement</li>
+                        <li>Construction</li>
+                        <li>Installation</li>
+                        <li>Final handover</li>
+                    </ul>
+                    <button class="package-cta">Get Quote</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journal Section -->
+    <section class="journal" id="journal">
+        <div class="journal-container">
+            <div class="journal-header">
+                <div class="eyebrow">INSIGHTS</div>
+                <h2>Design Journal</h2>
+            </div>
+            
+            <div class="journal-grid">
+                <article class="journal-card">
+                    <div class="journal-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=90&fit=crop" alt="Article">
+                    </div>
+                    <div class="journal-content">
+                        <span class="journal-date">March 15, 2024</span>
+                        <h3>The Art of Minimalist Living</h3>
+                        <p>Exploring how less can truly be more in modern home design.</p>
+                        <a href="#" class="read-more">Read Note →</a>
+                    </div>
+                </article>
+                
+                <article class="journal-card">
+                    <div class="journal-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=90&fit=crop" alt="Article">
+                    </div>
+                    <div class="journal-content">
+                        <span class="journal-date">March 8, 2024</span>
+                        <h3>Kitchen Design Trends 2024</h3>
+                        <p>What's new in modular kitchens and smart storage solutions.</p>
+                        <a href="#" class="read-more">Read Note →</a>
+                    </div>
+                </article>
+                
+                <article class="journal-card">
+                    <div class="journal-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=90&fit=crop" alt="Article">
+                    </div>
+                    <div class="journal-content">
+                        <span class="journal-date">March 1, 2024</span>
+                        <h3>Creating Productive Workspaces</h3>
+                        <p>Design principles for offices that inspire creativity and focus.</p>
+                        <a href="#" class="read-more">Read Note →</a>
+                    </div>
+                </article>
+                
+                <article class="journal-card">
+                    <div class="journal-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=90&fit=crop" alt="Article">
+                    </div>
+                    <div class="journal-content">
+                        <span class="journal-date">February 22, 2024</span>
+                        <h3>Sustainable Interior Design</h3>
+                        <p>Building beautiful homes with environmental responsibility.</p>
+                        <a href="#" class="read-more">Read Note →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-left">
+                <div class="contact-info">
+                    <h2>Ready to begin?</h2>
+                    <p>Get in touch with us today for a free consultation.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="label">Phone</span>
+                            <a href="#" id="contact-phone-link">09297766777</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="label">WhatsApp</span>
+                            <a href="#" id="contact-whatsapp-link">Chat with the studio</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="label">Location</span>
+                            <p id="contact-address">Patna, Bihar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-right">
+                <form class="contact-form" id="contactForm">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="tel" id="phone" placeholder="Your Phone" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <select id="project_type" required>
+                        <option value="">Select Project Type</option>
+                        <!-- Options populated dynamically from services -->
+                        <option value="Residential Interior">Residential Interior</option>
+                        <option value="Modular Kitchen">Modular Kitchen</option>
+                        <option value="Office Interior">Office Interior</option>
+                        <option value="Home Renovation">Home Renovation</option>
+                    </select>
+                    <select id="budget" required>
+                        <option value="">Select Budget</option>
+                        <option value="Under ₹2 Lakh">Under ₹2 Lakh</option>
+                        <option value="₹2 – 5 Lakh">₹2 – 5 Lakh</option>
+                        <option value="₹5 – 10 Lakh">₹5 – 10 Lakh</option>
+                        <option value="₹10 – 25 Lakh">₹10 – 25 Lakh</option>
+                    </select>
+                    <textarea id="message" placeholder="Size, number of rooms, style preferences…" rows="5"></textarea>
+                    <button type="submit" class="form-submit">BOOK FREE CONSULTATION</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 id="footer-business-name">7 Star Interior</h4>
+                    <p id="footer-tagline">A Patna-based interior design studio specializing in residential, kitchen, office interiors and turnkey projects.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#process">Process</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><a href="#" id="footer-phone-link">09297766777</a></p>
+                    <p><a href="#" id="footer-whatsapp-link">WhatsApp</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow</h4>
+                    <div class="social-links">
+                        <a href="#" id="social-instagram" aria-label="Instagram">Instagram</a>
+                        <a href="#" id="social-facebook" aria-label="Facebook">Facebook</a>
+                        <a href="#" id="social-youtube" aria-label="YouTube">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p id="footer-copyright">&copy; 2024 7 Star Interior. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Config must load BEFORE script.js -->
+    <script src="config.js"></script>
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
